@@ -1,1 +1,3 @@
-Welcome to the friendly_id wiki!
+The API documentation for FriendlyId can always be found at:
+
+"http://friendly-id.rubyforge.org":http://friendly-id.rubyforge.org
