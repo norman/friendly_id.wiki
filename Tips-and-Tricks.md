@@ -1,5 +1,8 @@
-User editable slug - with defaults
-=======================
+# FriendlyId Tips and Tricks
+
+Feel free to add any helpful hints for other users here.
+
+## User editable slug - with defaults
 
 Submitted by [maxcal](https://github.com/maxcal)
 
