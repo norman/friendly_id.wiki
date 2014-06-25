@@ -5,7 +5,7 @@ Say you have this classes:
 ```ruby
 class User < ActiveRecord::Base
   extend FriendlyId
-  friendly_id :name, :use => [:finders]
+  friendly_id :name, :use => [:slugged, :finders]
 end
 
 class SpecificUser < User
