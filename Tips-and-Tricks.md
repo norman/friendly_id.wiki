@@ -29,7 +29,7 @@ class Post < ActiveRecord::Base
   validates_presence_of :title
 
   def should_generate_new_friendly_id?
-    slug.blank? || title_changed?
+
   end
 end
 ```
@@ -58,8 +58,8 @@ class Post < ActiveRecord::Base
   extend FriendlyId
   friendly_id :slug, :use => [:slugged]
 
-  def should_generate_new_friendly_id?
-    slug.blank? || title_changed?
+ def should_generate_new_friendly_id?
+    temporary_slug_changed?
   end
  
  # track changes in non persisted attribute
