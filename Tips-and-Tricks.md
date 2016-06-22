@@ -58,7 +58,7 @@ class Post < ActiveRecord::Base
   extend FriendlyId
   friendly_id :slug, :use => [:slugged]
 
- def should_generate_new_friendly_id?
+  def should_generate_new_friendly_id?
     temporary_slug_changed?
   end
  
