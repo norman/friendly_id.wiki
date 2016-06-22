@@ -40,7 +40,7 @@ Submitted by [benpolinsky](https://github.com/benpolinsky)
 
 Case: 
 
-We want our Post to default to an ID unless the slug is set by the user.
+We want our Post to have an editable slug that doesn't default to another field.  The record's id will be used if no slug is set.
 
 example output:
 
