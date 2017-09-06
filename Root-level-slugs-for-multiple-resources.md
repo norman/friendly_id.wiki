@@ -1,4 +1,4 @@
-## Root level slugs 
+
 Given two unrelated models, City and Flower. 
 Instead of URLs like myapp/cities/amsterdam, we want the slugs on root level for both resources, so that the app can use myapp/amsterdam and myapp/tulips and render the correct view. 
 
