@@ -5,6 +5,8 @@ The API documentation for FriendlyId can always be found at:
 Helpful Hint:
 Make sure that you don't have a column called 'slug' on the model that you are applying this to. It will definitely throw errors and cause major headaches.
 
+The latest benchmarks for FriendlyId are maintained "here":http://bit.ly/friendly-id-benchmarks.
+
 The most current docs from the master branch can always be found "here":http://norman.github.io/friendly_id.
 
 Docs for older versions are also available:
