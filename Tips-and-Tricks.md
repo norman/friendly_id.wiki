@@ -29,11 +29,7 @@ class Post < ActiveRecord::Base
   validates_presence_of :title
 
   def should_generate_new_friendly_id?
-    if !slug?
-      name_changed?
-    else
-      false
-    end
+    slug.empty? && title_changed?
   end
 end
 ```
