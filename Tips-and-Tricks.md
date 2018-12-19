@@ -48,7 +48,7 @@ example output:
 post = Post.create(title: "How Long is a Long Long Time")
 post.slug 
 # nil
-post = Post.update_attributes(title: "Some other title", temporary_slug: "My favorite post)
+post.update_attributes(title: "Some other title", temporary_slug: "My favorite post)
 post.slug 
 # 'my-favorite-post'
 ```
