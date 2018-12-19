@@ -56,7 +56,7 @@ post.slug
 class Post < ActiveRecord::Base
   attr_accessor :temporary_slug
   extend FriendlyId
-  friendly_id :slug, :use => [:slugged]
+  friendly_id :temporary_slug, :use => [:slugged]
 
   def should_generate_new_friendly_id?
     temporary_slug_changed?
