@@ -9,7 +9,7 @@ For a full walk-through (and some more detailed coding) see https://medium.com/@
 2. Point root level slugs to the new SlugsController.
 3. Create a custom validator for uniqueness of slugs against both models.  
 
-```
+```ruby
 # Step 1: SlugsController
 class SlugsController < ApplicationController
 
@@ -42,7 +42,7 @@ class SlugsController < ApplicationController
 end
 ```
 
-```
+```ruby
 # Step 2: routes.rb
 # point all root level routes to slugs#show 
 
@@ -51,7 +51,7 @@ resources :flowers
 get "/:id", to: "slugs#show" 
 ```
 
-``` 
+```ruby
 #Step 3: Create custom validator file in models/concerns
 
 class SlugValidator < ActiveModel::EachValidator
