@@ -79,6 +79,8 @@ end
 
 ## Speed up mass backfilling
 
+Submitted by [anonoz](https://github.com/anonoz)
+
 If your existing model has a lot of callbacks, validations etc, you can skip all of them by creating an empty model class of its own inside migration file. For example:
 
 ```ruby
