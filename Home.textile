@@ -1,6 +1,6 @@
 The API documentation for FriendlyId can always be found at:
 
-[[http://norman.github.io/friendly_id/]]
+[[http://norman.github.io/friendly_id/file.Guide.html]]
 
 Helpful Hint:
 Make sure that you don't have a column called 'slug' on the model that you are applying this to. It will definitely throw errors and cause major headaches.
